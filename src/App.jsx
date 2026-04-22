@@ -5,6 +5,8 @@ import CollectionsSection from './components/CollectionSection'
 import GallerySection from './components/GallerySection'
 import AboutSection from './components/AboutSection'
 import ReviewsSection from './components/ReviewSection'
+import ContactSection from './components/ContactSection'
+import Footer from './components/Footer'
 
 const App = () => {
   return (
@@ -15,6 +17,8 @@ const App = () => {
       <GallerySection/>
       <AboutSection/>
       <ReviewsSection/>
+      <ContactSection/>
+      <Footer/>
     </div>
   )
 }
